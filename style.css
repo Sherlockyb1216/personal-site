@@ -108,8 +108,8 @@ button:focus-visible {
 }
 
 .eyebrow {
-  font: 11px/1 var(--mono);
-  letter-spacing: 0.22em;
+  font: 14px/1 var(--mono);
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--accent);
 }
@@ -185,7 +185,7 @@ button:focus-visible {
 }
 
 .sec-label .num {
-  font: 11px/1 var(--mono);
+  font: 14px/1 var(--mono);
   letter-spacing: 0.1em;
   color: var(--accent);
 }
@@ -271,8 +271,8 @@ button:focus-visible {
 .desc-k {
   display: inline-block;
   margin-right: 8px;
-  font: 10.5px/1 var(--mono);
-  letter-spacing: 0.12em;
+  font: 13px/1 var(--mono);
+  letter-spacing: 0.08em;
   color: var(--accent);
   vertical-align: 1px;
 }
@@ -328,8 +328,8 @@ button:focus-visible {
 }
 
 .skill-group h3 {
-  font: 11px/1 var(--mono);
-  letter-spacing: 0.16em;
+  font: 13px/1 var(--mono);
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent);
   margin-bottom: 14px;
