@@ -34,7 +34,7 @@
 
     <section id="about" class="section container">
       <div class="sec-label"><span class="num">01</span><h2>关于</h2></div>
-      <p class="about-text">数学本科，转向大模型应用开发。正在做的事：把模型能力落地成能用的服务——微调、检索增强、流式接口。关注方向：RAG 的工程化、推理成本、评测。</p>
+      <p class="about-text">数学本科，转向大模型应用开发。做过两个端到端项目：医疗问答的 LoRA 微调与安全拒答、多模态语音交互中台。关注方向：RAG 的工程化、推理成本、评测。</p>
     </section>
 
     <section id="projects" class="section container">
@@ -43,32 +43,35 @@
         <article class="project-card project-card--featured">
           <div>
             <div class="card-index">01</div>
-            <h3 class="card-title">项目一 · 待补充</h3>
-            <p class="card-desc">问题、做法、结果的一段描述。这里放最重要的那个项目。</p>
+            <h3 class="card-title">华佗智诊 · 医疗问答平台</h3>
+            <p class="card-desc card-desc--detail">
+              <span class="desc-k">问题</span>通用模型答医疗问题术语不专业、格式散，急重症又缺安全边界。<br />
+              <span class="desc-k">做法</span>Qwen2.5-7B 用 LoRA 在 1.8 万条清洗数据上微调，vLLM 部署，Flask 流式接口，关键词与置信度双重拒答。<br />
+              <span class="desc-k">结果</span>高风险召回 48/52（92%），常规咨询误伤 0，评测一条命令复跑。
+            </p>
           </div>
           <div class="card-foot">
-            <p class="card-tags"><span>技术标签</span><span>技术标签</span></p>
-            <span class="card-year">年份</span>
+            <p class="card-tags"><span>PyTorch</span><span>LoRA</span><span>vLLM</span><span>Flask</span></p>
+            <span class="card-year">2026</span>
           </div>
         </article>
         <article class="project-card">
           <div>
-            <h3 class="card-title">项目二 · 待补充</h3>
-            <p class="card-desc">一句话描述。</p>
+            <h3 class="card-title">小智 · 多模态语音中台</h3>
+            <p class="card-desc">语音问答 API：规则分流 + DeepSeek 兜底，TTS 输出，TTS 失败自动降级为纯文本。</p>
           </div>
           <div class="card-foot">
-            <p class="card-tags"><span>技术标签</span></p>
-            <span class="card-year">年份</span>
+            <p class="card-tags"><span>FastAPI</span><span>DeepSeek</span><span>RAG</span></p>
+            <span class="card-year">2026</span>
           </div>
         </article>
         <article class="project-card">
           <div>
-            <h3 class="card-title">项目三 · 待补充</h3>
-            <p class="card-desc">一句话描述。</p>
+            <h3 class="card-title">更多项目</h3>
+            <p class="card-desc">代码、实验与后续实践都在 GitHub。</p>
           </div>
           <div class="card-foot">
-            <p class="card-tags"><span>技术标签</span></p>
-            <span class="card-year">年份</span>
+            <a class="card-more" href="https://github.com/Sherlockyb1216">github.com/Sherlockyb1216 →</a>
           </div>
         </article>
       </div>
@@ -100,8 +103,8 @@
       <div class="sec-label"><span class="num">04</span><h2>联系</h2></div>
       <p class="contact-text">想聊聊项目或机会，欢迎来信。</p>
       <div class="contact-links">
-        <a class="contact-mail" href="mailto:you@example.com">you@example.com</a>
-        <a class="contact-gh" href="https://github.com/yourname">github.com/yourname</a>
+        <a class="contact-mail" href="mailto:2581570429@qq.com">2581570429@qq.com</a>
+        <a class="contact-gh" href="https://github.com/Sherlockyb1216">github.com/Sherlockyb1216</a>
       </div>
     </section>
   </main>
