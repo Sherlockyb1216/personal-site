@@ -20,9 +20,10 @@ export const projects = [
     year: '2026',
   },
   {
-    id: 'more',
-    title: '更多项目',
-    desc: '代码、实验与后续实践都在 GitHub。',
-    link: { href: 'https://github.com/Sherlockyb1216', text: 'github.com/Sherlockyb1216' },
+    id: 'myagent',
+    title: 'MyAgent · 从零手写的 AI Agent',
+    desc: '工具循环、长期记忆、自我审查、多角色协作；55 条回归测试、7 条评测，网页版只用标准库。',
+    tags: ['Python', 'DeepSeek', 'Ollama'],
+    year: '2026',
   },
 ];

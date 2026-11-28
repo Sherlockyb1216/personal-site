@@ -209,6 +209,11 @@ button:focus-visible {
   gap: 14px;
 }
 
+.projects-more {
+  margin-top: 22px;
+  text-align: right;
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
