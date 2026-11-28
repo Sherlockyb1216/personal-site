@@ -233,26 +233,13 @@ button:focus-visible {
   box-shadow: var(--shadow-hover);
 }
 
-.project-card--featured {
-  grid-column: span 2;
-  grid-row: span 2;
-  min-height: 430px;
-  padding: 36px;
-}
-
 .card-index {
-  font-size: 84px;
+  font-size: 44px;
   line-height: 1;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.04em;
   font-weight: 700;
   color: var(--accent);
-}
-
-.project-card--featured .card-title {
-  font-size: 34px;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
-  margin-top: 10px;
+  margin-bottom: 14px;
 }
 
 .card-title {
@@ -266,20 +253,6 @@ button:focus-visible {
   font-size: 14.5px;
   margin-top: 10px;
   max-width: 42ch;
-}
-
-.card-desc--detail {
-  line-height: 1.85;
-  margin-top: 14px;
-}
-
-.desc-k {
-  display: inline-block;
-  margin-right: 8px;
-  font: 13px/1 var(--mono);
-  letter-spacing: 0.08em;
-  color: var(--accent);
-  vertical-align: 1px;
 }
 
 .card-more {
@@ -450,19 +423,8 @@ button:focus-visible {
     grid-template-columns: 1fr;
   }
 
-  .project-card--featured {
-    grid-column: auto;
-    grid-row: auto;
-    min-height: 0;
-    padding: 28px;
-  }
-
-  .project-card--featured .card-title {
-    font-size: 26px;
-  }
-
   .card-index {
-    font-size: 64px;
+    font-size: 40px;
   }
 
   .skills-grid {
