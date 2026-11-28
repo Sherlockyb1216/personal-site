@@ -1,118 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>杨波 · 大模型应用开发</title>
-  <meta name="description" content="杨波的个人主页与作品集：大模型应用开发、RAG、AI 后端。" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="#top">杨波</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
-      <nav id="site-nav" class="site-nav" aria-label="主导航">
-        <a href="#about">关于</a>
-        <a href="#projects">项目</a>
-        <a href="#skills">技能</a>
-        <a href="#contact">联系</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section id="top" class="hero container">
-      <p class="eyebrow">大模型应用开发 / AIGC</p>
-      <h1>你好，<br />我是杨波</h1>
-      <p class="tagline">把大模型能力做成可用的产品：微调、RAG、服务化。</p>
-      <div class="hero-actions">
-        <a class="button" href="#projects">看项目</a>
-        <a class="button button-ghost" href="#contact">联系我</a>
-      </div>
-    </section>
-
-    <section id="about" class="section container">
-      <div class="sec-label"><span class="num">01</span><h2>关于</h2></div>
-      <p class="about-text">数学本科，转向大模型应用开发。做过两个端到端项目：医疗问答的 LoRA 微调与安全拒答、多模态语音交互中台。关注方向：RAG 的工程化、推理成本、评测。</p>
-    </section>
-
-    <section id="projects" class="section container">
-      <div class="sec-label"><span class="num">02</span><h2>精选项目</h2></div>
-      <div class="projects-grid">
-        <article class="project-card project-card--featured">
-          <div>
-            <div class="card-index">01</div>
-            <h3 class="card-title">华佗智诊 · 医疗问答平台</h3>
-            <p class="card-desc card-desc--detail">
-              <span class="desc-k">问题</span>通用模型答医疗问题术语不专业、格式散，急重症又缺安全边界。<br />
-              <span class="desc-k">做法</span>Qwen2.5-7B 用 LoRA 在 1.8 万条清洗数据上微调，vLLM 部署，Flask 流式接口，关键词与置信度双重拒答。<br />
-              <span class="desc-k">结果</span>高风险召回 48/52（92%），常规咨询误伤 0，评测一条命令复跑。
-            </p>
-          </div>
-          <div class="card-foot">
-            <p class="card-tags"><span>PyTorch</span><span>LoRA</span><span>vLLM</span><span>Flask</span></p>
-            <span class="card-year">2026</span>
-          </div>
-        </article>
-        <article class="project-card">
-          <div>
-            <h3 class="card-title">小智 · 多模态语音中台</h3>
-            <p class="card-desc">语音问答 API：规则分流 + DeepSeek 兜底，TTS 输出，TTS 失败自动降级为纯文本。</p>
-          </div>
-          <div class="card-foot">
-            <p class="card-tags"><span>FastAPI</span><span>DeepSeek</span><span>RAG</span></p>
-            <span class="card-year">2026</span>
-          </div>
-        </article>
-        <article class="project-card">
-          <div>
-            <h3 class="card-title">更多项目</h3>
-            <p class="card-desc">代码、实验与后续实践都在 GitHub。</p>
-          </div>
-          <div class="card-foot">
-            <a class="card-more" href="https://github.com/Sherlockyb1216">github.com/Sherlockyb1216 →</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="section container">
-      <div class="sec-label"><span class="num">03</span><h2>技能</h2></div>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <h3>大模型与微调</h3>
-          <ul><li>PyTorch / LoRA</li><li>LLaMA-Factory</li></ul>
-        </div>
-        <div class="skill-group">
-          <h3>AI 应用</h3>
-          <ul><li>LangChain</li><li>RAG / 向量检索</li></ul>
-        </div>
-        <div class="skill-group">
-          <h3>后端</h3>
-          <ul><li>FastAPI / Flask</li><li>异步 / 流式响应</li></ul>
-        </div>
-        <div class="skill-group">
-          <h3>工具</h3>
-          <ul><li>Docker / Linux</li><li>SQLite</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section container">
-      <div class="sec-label"><span class="num">04</span><h2>联系</h2></div>
-      <p class="contact-text">想聊聊项目或机会，欢迎来信。</p>
-      <div class="contact-links">
-        <a class="contact-mail" href="mailto:2581570429@qq.com">2581570429@qq.com</a>
-        <a class="contact-gh" href="https://github.com/Sherlockyb1216">github.com/Sherlockyb1216</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container"><p>© <span id="year">2026</span> 杨波</p></div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>杨波 · 大模型应用开发</title>
+    <meta name="description" content="杨波的个人主页与作品集：大模型应用开发、RAG、AI 后端。" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
