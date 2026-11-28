@@ -206,6 +206,7 @@ button:focus-visible {
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  align-items: start;
   gap: 14px;
 }
 
@@ -253,6 +254,71 @@ button:focus-visible {
   font-size: 14.5px;
   margin-top: 10px;
   max-width: 42ch;
+}
+
+.card-details {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+.card-details summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  cursor: pointer;
+  font: 11.5px/1.5 var(--mono);
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  transition: color 0.2s;
+}
+
+.card-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.card-details summary::before {
+  content: "+";
+  font-size: 13px;
+  color: var(--accent);
+}
+
+.card-details[open] summary::before {
+  content: "−";
+}
+
+.card-details summary:hover,
+.card-details[open] summary {
+  color: var(--ink);
+}
+
+.detail-list {
+  display: grid;
+  gap: 10px;
+  margin: 12px 0 0;
+}
+
+.detail-list dt {
+  font: 11.5px/1 var(--mono);
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.detail-list dd {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.card-note {
+  margin-top: 12px;
+  padding-left: 10px;
+  border-left: 2px solid var(--accent);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
 }
 
 .card-more {
